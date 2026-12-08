@@ -1,0 +1,26 @@
+feature,importance
+num__accommodates,0.3092550825632401
+num__bathrooms_num,0.08146231864673714
+num__is_shared_bath,0.07147012233564194
+num__minimum_nights,0.06550198712696108
+num__dist_to_wharf_km,0.040176330074179784
+num__latitude,0.029747346489330573
+num__dist_to_downtown_km,0.02866424029898834
+num__host_total_listings_count,0.025196741074363812
+num__has_gym,0.024801240188528383
+num__reviews_per_month,0.023217623243705337
+num__host_tenure_days,0.020928837202133344
+num__availability_365,0.020280225009574094
+num__maximum_nights,0.020252059909253262
+num__longitude,0.018921846721601323
+num__host_listings_count,0.01711402250124303
+num__review_scores_mean,0.01680288767566415
+num__number_of_reviews,0.01546063830465202
+num__amenities_count,0.015445669815496643
+num__number_of_reviews_ltm,0.015397510460941689
+num__bedrooms,0.013326056240097523
+cat__room_type_Private room,0.011502968829027883
+num__host_acceptance_rate,0.010303688422906639
+num__availability_90,0.009092552396144054
+cat__room_type_Entire home/apt,0.008781496027254964
+num__availability_60,0.007169682080326019
