@@ -1,0 +1,20 @@
+{
+  "n_listings": 5765,
+  "price_mean_usd": 210.28,
+  "price_median_usd": 149.0,
+  "price_min_usd": 10.0,
+  "price_max_usd": 2500.0,
+  "room_type_counts": {
+    "Entire home/apt": 3676,
+    "Private room": 1964,
+    "Hotel room": 65,
+    "Shared room": 60
+  },
+  "top_5_neighbourhoods": {
+    "Downtown/Civic Center": 696,
+    "Mission": 498,
+    "South of Market": 414,
+    "Western Addition": 376,
+    "Nob Hill": 296
+  }
+}
